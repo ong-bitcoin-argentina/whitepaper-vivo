@@ -316,6 +316,14 @@ a.chip:hover{border-color:var(--orange)}
 .sato-q.free{background:transparent;border:1.5px dashed var(--orange);color:var(--orange-ink);font-weight:600}
 @media (max-width:620px){.puzzle{grid-template-columns:1fr}.ref{grid-template-columns:1fr;gap:6px}}
 
+/* Video animado de cada capítulo */
+.ch-video{display:grid;gap:10px;min-width:0}
+.ch-video video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);background:var(--night)}
+.ch-video-foot{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:space-between;font-size:14px;color:var(--ink-2)}
+.ch-video-foot a{font-weight:600}
+.ch-video summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--orange-ink)}
+.ch-video details p{margin-top:8px;max-width:70ch}
+
 /* Archivo */
 .search{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px var(--text)}
 
@@ -373,15 +381,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </main>
 
 <footer><div class="wrap">
-  <span>Proyecto educativo propuesto para Bitcoin.ar · Edición 1.5. Las explicaciones son paráfrasis editoriales y no reemplazan al documento original.</span>
+  <span>Proyecto educativo propuesto para Bitcoin.ar · Edición 1.6. Las explicaciones son paráfrasis editoriales y no reemplazan al documento original.</span>
   <span class="flinks"><a href="#referencias">Referencias del paper</a><a id="satoFoot" target="_blank" rel="noopener" hidden>Preguntale a Sato ↗</a><a href="https://games.rodo.es/rompecabezas" target="_blank" rel="noopener">Rompecabezas del white paper ↗</a><a href="https://bitcoin.ar/mediakit/" target="_blank" rel="noopener">Identidad visual de Bitcoin.ar ↗</a></span>
 </div></footer>
 
-<script src="content.js?v=1.5"></script>
-<script src="sources.js?v=1.5"></script>
-<script src="references.js?v=1.5"></script>
-<script src="sato.js?v=1.5"></script>
-<script src="app.js?v=1.5"></script>
+<script src="content.js?v=1.6"></script>
+<script src="sources.js?v=1.6"></script>
+<script src="references.js?v=1.6"></script>
+<script src="sato.js?v=1.6"></script>
+<script src="videos.js?v=1.6"></script>
+<script src="app.js?v=1.6"></script>
 
 </body>
 </html>
