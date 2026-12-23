@@ -30,4 +30,4 @@ Es un sitio estático: no necesita compilación, dependencias ni backend.
 
 ## Compartir
 
-`og-image.png` (1200×630) es la vista previa que muestran WhatsApp y otras redes al compartir el enlace; `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` e `icon-512.png` son los íconos. Las etiquetas `og:` de `index.html` usan la URL absoluta de GitHub Pages: si el sitio se muda de dominio, hay que actualizarlas.
+`og-image.png` (1200×630) es la vista previa que muestran WhatsApp y otras redes al compartir el enlace; `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` e `icon-512.png` son los íconos. Las etiquetas `og:` de `index.html` usan la URL absoluta de https://whitepaper.bitcoin.ar: si el sitio se muda de dominio, hay que actualizarlas.
