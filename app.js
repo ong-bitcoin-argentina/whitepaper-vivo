@@ -97,6 +97,12 @@ function satoAsk(i){
   return `<section class="card sato-ask"><div class="label">${satoAv()}Profundizá con Sato</div><p>¿Te quedó una duda? Sato, el honey badger de Bitcoin.ar, responde en ChatGPT. Elegí una pregunta o escribí la tuya.</p><div class="sato-qs">${qs.map((q,k)=>`<a class="sato-q" target="_blank" rel="noopener" data-k="${k}" href="${SATO.gpt}?q=${encodeURIComponent(satoPrompt(i,q))}">${q}<span aria-hidden="true">↗</span></a>`).join('')}<a class="sato-q free" target="_blank" rel="noopener" href="${SATO.gpt}">Hacerle mi propia pregunta<span aria-hidden="true">↗</span></a></div><p class="muted" id="satoNote">Al elegir una pregunta también la copiamos: si no aparece escrita en el chat, pegala. Sato es una IA y puede equivocarse; ante la duda, volvé al texto original.</p></section>`;
 }
 (function(){const h=$('#satoHello');if(h)h.innerHTML=satoTalk('¡Hola! Soy Sato 👋',`El honey badger de Bitcoin.ar (no confundir con Satoshi). Te acompaño en los 12 capítulos con datos y consejos${SATO.gpt?`, y si te quedan dudas, <a href="${SATO.gpt}" target="_blank" rel="noopener">preguntame en ChatGPT ↗</a>`:''}.`);initSato(h);const f=$('#satoFoot');if(f&&SATO.gpt){f.href=SATO.gpt;f.hidden=false}})();
+// El video animado del capítulo: sin sonido, con el texto en pantalla y también escrito abajo.
+function videoCard(i){
+  const v=videos[i];if(!v)return '';
+  const f=`videos/capitulo-${String(i+1).padStart(2,'0')}`;
+  return `<section class="ch-video"><video controls playsinline preload="none" width="1920" height="1080" poster="${f}.jpg" src="${f}.mp4" aria-label="Video animado del capítulo ${i+1}: ${chapters[i].t}"></video><div class="ch-video-foot"><span>El capítulo en ${v.seg} segundos, sin sonido</span><a href="${f}.mp4" download="whitepaper-vivo-capitulo-${i+1}.mp4">Descargar para compartir</a></div><details><summary>Leer lo que dice el video</summary><p>${v.texto.join(' ')}</p></details></section>`;
+}
 function render(i){
   epoch++;active=i;seen.add(i);saveSeen();drawProgress();
   const c=chapters[i];
@@ -111,6 +117,7 @@ function render(i){
     <div class="chips"><a class="chip" target="_blank" rel="noopener" href="${pdf}#page=${c.p}">Página ${c.p} del original ↗</a>${refs.filter(r=>r.ch.includes(i+1)).length?`<a class="chip" href="#referencias">El paper cita ${refs.filter(r=>r.ch.includes(i+1)).map(r=>'['+r.n+']').join('')}</a>`:''}${srcs.length?`<a class="chip" href="#fuentes">${srcs.length} fuente${srcs.length===1?'':'s'} de Satoshi</a>`:''}${words.length?`<span class="chip">${words.length} palabra${words.length===1?'':'s'} nueva${words.length===1?'':'s'}</span>`:''}</div>
   </div>
   ${satoTalk('Sato dice',SATO.chapters[i].dice,i%2===1)}
+  ${videoCard(i)}
   <div class="layers"><span>Mostrar:</span>${toggles}</div>
   ${layers.explain?`
   <section class="card explain"><div class="label">${icon.explain}El problema</div><div class="prose">${c.problema}</div></section>

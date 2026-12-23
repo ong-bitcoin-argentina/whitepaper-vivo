@@ -9,7 +9,7 @@ Principio editorial: **rigor técnico, rigor de contenido y simpatía en el diá
 Es un sitio estático: no necesita compilación, dependencias ni backend.
 
 - **Local:** desde esta carpeta, `python3 -m http.server 8000` y abrir http://localhost:8000.
-- **Publicado:** copiar `index.html`, `content.js` y `app.js` a cualquier servidor estático (por ejemplo GitHub Pages). Usar HTTPS: los laboratorios calculan SHA-256 con Web Crypto, que lo requiere.
+- **Publicado:** copiar todo el contenido de esta carpeta a cualquier servidor estático (por ejemplo GitHub Pages). Usar HTTPS: los laboratorios calculan SHA-256 con Web Crypto, que lo requiere.
 
 ## Archivos
 
@@ -17,6 +17,7 @@ Es un sitio estático: no necesita compilación, dependencias ni backend.
 - `content.js`: los 12 capítulos. Cada uno tiene: la idea, el problema que resuelve, cómo funciona paso a paso, un caso contado de punta a punta, por qué funciona, errores comunes, de 2008 a hoy y una pregunta para pensar.
 - `sources.js`: el archivo de Satoshi curado y las 8 referencias del paper con enlaces verificados (`references.js`). Cada entrada es un correo o post concreto, leído antes de incluirlo, con enlace directo, interlocutor, qué se discute, por qué importa para el capítulo y una cita textual breve con traducción propia.
 - `sato.js`: Sato, el honey badger de Bitcoin.ar, acompaña cada capítulo (comentario inicial, "Sato te avisa" y preguntas para profundizar en su GPT). El enlace al GPT está en una sola línea (`SATO.gpt`): si OpenAI discontinúa los GPT, se cambia ahí o se deja vacío para ocultar los botones.
+- `videos.js` y `videos/`: un video animado en 2D por capítulo (MP4 de 1920×1080, unos 30 segundos, sin sonido y con el texto en pantalla), su imagen de portada y la transcripción. El dibujo está en `videos/fuente/`: `motor.js` tiene los personajes y las piezas, y `capitulos-*.js` las escenas y los textos. Para regenerar, desde `videos/fuente/`: `node render.js 1 2 3` (necesita Playwright y ffmpeg), copiar lo que queda en `out/` a `videos/` y, si cambió un texto, actualizarlo también en `videos.js`.
 - `app.js`: navegación, progreso de lectura, diccionario de palabras nuevas, el archivo con buscador y un laboratorio interactivo por capítulo (doble gasto en la red, cadena de hashes, prueba de trabajo, bifurcación, emisión, árbol de Merkle, prueba SPV, armado de transacciones, privacidad y la calculadora de la sección 11 traducida del código en C del paper).
 
 ## Estado del contenido

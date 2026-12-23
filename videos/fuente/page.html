@@ -1,0 +1,4 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:SG;src:url(sgx.woff2);font-weight:300 700;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}@font-face{font-family:SG;src:url(sg.woff2);font-weight:300 700}@font-face{font-family:JB;src:url(jb.ttf);font-weight:700}body{margin:0}</style><canvas id=c width=1920 height=1080></canvas>
+<script src=../../sato.js></script><script src=motor.js></script><script src=hashes.js></script><script src=capitulos-01-04.js></script><script src=capitulos-05-08.js></script><script src=capitulos-09-12.js></script>
+<script>const ctx=c.getContext('2d',{willReadFrequently:true});window.ready=Promise.all(['700 60px SG','700 60px JB'].flatMap(f=>[document.fonts.load(f,'Aá'),document.fonts.load(f,'₿')]));
+window.frame=(i,t,q=.93)=>{drawFrame(ctx,i,t);return c.toDataURL('image/jpeg',q)}</script>
