@@ -67,8 +67,9 @@ p{margin:0}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--night)}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--night);color:var(--on-night)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
-.brand{font:700 20px/1 var(--display);color:inherit;text-decoration:none;letter-spacing:-.02em}
-.brand b{color:var(--orange)}
+.brand{display:block;flex:none;line-height:0}
+.brand img{display:block;height:24px;width:auto}
+@media (max-width:400px){.brand img{height:20px}}
 .progress{display:flex;align-items:center;gap:10px;font-size:13px;color:#c9c2b8}
 .meter{width:120px;height:8px;border-radius:99px;background:#2d3838;overflow:hidden}
 .meter i{display:block;height:100%;background:var(--orange);border-radius:99px;transition:width .4s}
@@ -351,7 +352,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-bet
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand" href="https://bitcoin.ar" target="_blank" rel="noopener"><b>{₿}</b> bitcoin.ar</a>
+  <a class="brand" href="https://bitcoin.ar" target="_blank" rel="noopener"><img src="logo-bitcoin-ar.png" alt="Bitcoin.ar" width="147" height="24"></a>
   <div class="progress" aria-live="polite"><span id="progTxt">0 de 12 capítulos</span><div class="meter" aria-hidden="true"><i id="progBar" style="width:0%"></i></div></div>
 </div></header>
 
