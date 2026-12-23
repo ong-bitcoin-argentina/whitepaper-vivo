@@ -26,9 +26,8 @@ Es un sitio estático: no necesita compilación, dependencias ni backend.
 - Las definiciones del diccionario y los textos de guía de los laboratorios están pendientes de revisión técnica.
 - Fuentes: se indexaron los 39 correos y 543 posts de foro de Satoshi en el Satoshi Nakamoto Institute (SNI), se leyeron 59 candidatos y se eligieron 39. Las citas son textuales del original en inglés tal como aparece en el SNI (licencia CC BY-SA 4.0); las traducciones son editoriales. Cuando el SNI no muestra el nombre del interlocutor, no se lo atribuye.
 - Para sumar una fuente: leerla entera, completar todos los campos de `sources.js` y no publicar citas sin copiarlas del original.
-- La marca textual es provisional: reemplazarla por el logo oficial del Mediakit.
 - El sitio no recopila datos. El progreso de lectura se guarda solo en el navegador de cada persona.
 
 ## Compartir
 
-`og-image.png` (1200×630) es la vista previa que muestran WhatsApp y otras redes al compartir el enlace; `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` e `icon-512.png` son los íconos. Las etiquetas `og:` de `index.html` usan la URL absoluta de GitHub Pages: si el sitio se muda de dominio, hay que actualizarlas.
+`og-image.png` (1200×630) es la vista previa que muestran WhatsApp y otras redes al compartir el enlace; `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` e `icon-512.png` son los íconos. Las etiquetas `og:` de `index.html` usan la URL absoluta de https://whitepaper.bitcoin.ar: si el sitio se muda de dominio, hay que actualizarlas.
