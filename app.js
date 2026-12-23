@@ -102,7 +102,7 @@ function satoAsk(i){
 function videoCard(i){
   const v=videos[i];if(!v)return '';
   const f=`videos/capitulo-${String(i+1).padStart(2,'0')}`;
-  return `<section class="ch-video"><h3>Capítulo ${i+1}: ${chapters[i].t} <em>Voz gracias a 11.ai</em></h3><video controls playsinline preload="none" width="1920" height="1080" poster="${f}.jpg" src="${f}.mp4" aria-label="Video narrado del capítulo ${i+1}: ${chapters[i].t}"></video><div class="ch-video-foot"><span>El capítulo en ${v.seg} segundos, con voz</span><a href="${f}.mp4" download="whitepaper-vivo-capitulo-${i+1}.mp4">Descargar para compartir</a></div><details><summary>Leer lo que dice el video</summary><p>${v.texto.join(' ')}</p></details></section>`;
+  return `<section class="ch-video"><h3>Capítulo ${i+1}: ${chapters[i].t} <em>Voz gracias a 11.ai</em></h3><video controls playsinline preload="none" width="1920" height="1080" poster="${f}.jpg" src="${f}.mp4" aria-label="Video narrado del capítulo ${i+1}: ${chapters[i].t}"></video><div class="ch-video-foot"><span>El capítulo en ${v.seg} segundos, con voz</span><a href="${f}.mp4" download="Capítulo ${i+1} - ${chapters[i].t} - Voz gracias a 11.ai.mp4">Descargar para compartir</a></div><details><summary>Leer lo que dice el video</summary><p>${v.texto.join(' ')}</p></details></section>`;
 }
 function render(i){
   epoch++;active=i;seen.add(i);saveSeen();drawProgress();
