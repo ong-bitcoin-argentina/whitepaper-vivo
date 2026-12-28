@@ -59,7 +59,8 @@ function drawProgress(){
   $('#archive').onclick=()=>{location.hash='archivo'};
   const act=$('#nav a.active');if(act&&matchMedia('(max-width:880px)').matches){const nv=$('#nav');nv.scrollLeft=act.offsetLeft-nv.clientWidth/2+act.clientWidth/2}
   $('#startBtn').textContent=n&&n<12?'Seguir leyendo →':n===12?'Volver al capítulo 1 →':'Empezar por el capítulo 1 →';
-  if(n&&n<12){const nx=chapters.findIndex((_,j)=>!seen.has(j));$('#startBtn').href='#capitulo-'+(nx+1)}
+  // Siempre se recalcula: al abrir la web, el capítulo 1 se muestra sin contar como leído y el enlace no puede quedar en el 2
+  const nx=n&&n<12?chapters.findIndex((_,j)=>!seen.has(j)):0;$('#startBtn').href='#capitulo-'+(nx+1);
 }
 
 function srcCard(s,showChapters){
